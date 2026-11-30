@@ -36,7 +36,7 @@ Full-Stack Developer | Building Real-World, Scalable Applications
 
 ---
 
-## Skills & Tools
+## Skills & 
 
 <p>
 
